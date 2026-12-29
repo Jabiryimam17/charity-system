@@ -60,6 +60,9 @@ INSTALLED_APPS = [
     'apps.blockchain',
     'apps.users',
     'apps.auths',
+    'apps.proposals',
+    'apps.reputation',
+    'apps.reviews',
 ]
 CORS_ALLOW_ALL_ORIGINS = True
 AUTH_USER_MODEL = 'users.User'
@@ -212,6 +215,9 @@ WEB3_WEBSOCKET_URL = os.getenv('WEB3_WEBSOCKET_URL', 'ws://localhost:8545')
 BLOCK_TRACKER_RANGE = int(os.getenv('BLOCK_TRACKER_RANGE', '100'))
 USER_REGISTRAR_CONTRACT_ADDRESS = os.getenv('USER_REGISTRAR_CONTRACT_ADDRESS')
 REPUTATION_CURVE_EXPONENT = 2
+
+# Reviews (Phase 2 — Expert Review): weighted-score threshold for node approval.
+NODE_APPROVAL_THRESHOLD = int(os.getenv('NODE_APPROVAL_THRESHOLD', '70'))
 # GCP cloud vision settings
 os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = os.path.join(BASE_DIR, "gcloud-key.json")
 

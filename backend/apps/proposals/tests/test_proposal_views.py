@@ -156,3 +156,5 @@ def test_comments_list_and_create(api_client, reviewer_user, proposal):
     assert create_res.data['user_id'] == reviewer_user.id
     assert 'likes' in create_res.data
     assert 'dislikes' in create_res.data
+
+

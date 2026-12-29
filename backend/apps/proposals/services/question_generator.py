@@ -2,10 +2,19 @@ from openai import OpenAI
 from django.conf import settings
 import json
 
-client = OpenAI(
-    api_key=settings.OPENAI_API_KEY,
-    base_url=settings.OPENAI_BASE_URL
-)
+
+def _build_client():
+    api_key = getattr(settings, 'OPENAI_API_KEY', None)
+    if not api_key:
+        return None
+
+    kwargs = {'api_key': api_key}
+    base_url = getattr(settings, 'OPENAI_BASE_URL', None)
+    if base_url:
+        kwargs['base_url'] = base_url
+    return OpenAI(**kwargs)
+
+
 STANDARD_QUESTIONS = [
     "Is the budget estimate realistic for the described scope?",
     "Who are the direct beneficiaries and how were they identified?",
@@ -15,6 +24,10 @@ STANDARD_QUESTIONS = [
 ]
 
 def generate_ai_questions(title: str, description:str, category:str) -> list[str]:
+    client = _build_client()
+    if client is None:
+        return []
+
     prompt = f"""You are evaluating a charity proposal for a governance system.
     Based on the proposal below, generate 4 specific review questions that reviewers should answer.
     Focus on domain-specific concerns, unusual claims, missing details, or feasibility risks.
@@ -27,7 +40,7 @@ def generate_ai_questions(title: str, description:str, category:str) -> list[str
     """
     try:
         response = client.chat.completions.create(
-            model=set.OPENROUTER_MODEL,
+            model=getattr(settings, 'OPENROUTER_MODEL', 'gpt-4o-mini'),
             messages=[{'role':'user', 'content':prompt}],
             max_tokens=500,
             temperature=0.4
@@ -38,7 +51,7 @@ def generate_ai_questions(title: str, description:str, category:str) -> list[str
             raw = raw.split("```")[1]
             if raw.startswith("json"):
                 raw = raw[4:]
-        questions = json.load(raw.strip())
+        questions = json.loads(raw.strip())
         if not isinstance(questions, list):
             raise ValueError("Invalid response format")
         return [str(q) for q in questions]

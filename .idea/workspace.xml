@@ -5,28 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1e837e8b-f71b-4fb9-ba68-3bc2d1f415ac" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/auths/services/email_otp.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/auths/services/email_otp.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/auths/tests/test_email_otp_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/auths/tests/test_email_otp_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/auths/tests/test_email_otp_views.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/auths/tests/test_email_otp_views.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/auths/views/email_otp.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/auths/views/email_otp.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/events_abi.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/blockchain/events_abi.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/handlers/UserRegistrarHandlers.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/blockchain/handlers/UserRegistrarHandlers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/listeners/polling.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/listeners/websocket.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/blockchain/listeners/websocket.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/management/commands/run_polling_listener.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/blockchain/management/commands/run_polling_listener.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/management/commands/run_ws_listener.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/blockchain/management/commands/run_ws_listener.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/blockchain/routers.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/blockchain/routers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/proposals/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/proposals/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/proposals/services/question_generator.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/proposals/services/question_generator.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/proposals/templates/proposals/submit.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/proposals/tests/test_proposal_views.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/proposals/tests/test_proposal_views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/proposals/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/proposals/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/apps/reputation/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/reputation/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/apps/users/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/users/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/users/services.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/users/services.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/apps/users/tasks.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/apps/users/tasks.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/core/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/settings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/core/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/core/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/blockchain/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/blockchain/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/blockchain/src/User-Registral.sol" beforeDir="false" afterPath="$PROJECT_DIR$/blockchain/src/User-Registral.sol" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/app/login/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/app/login/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,7 +29,7 @@
     </persistenceIdMap>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="18362" />
+    <option name="cachedIndexableFilesCount" value="18389" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -63,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000018525523315" />
-      <entry key="MS500" value="1.1015722234905205" />
-      <entry key="S2" value="2.0957015238117824" />
-      <entry key="S5" value="2.956642094506753" />
-      <entry key="S10" value="3.411669390274125" />
-      <entry key="S30" value="3.786510136087419" />
-      <entry key="S60" value="3.9077537848383987" />
-      <entry key="M2" value="4.531678017503577" />
-      <entry key="M5" value="11.83661900567255" />
-      <entry key="M10" value="38.45602611754308" />
-      <entry key="M15" value="73.71435666002785" />
-      <entry key="M30" value="173.8041759377954" />
-      <entry key="H1" value="321.52282558774596" />
-      <entry key="H2" value="568.7350832651163" />
-      <entry key="H4" value="920.9200417649811" />
-      <entry key="D1" value="1599.1505268473034" />
-      <entry key="W1" value="1783.530968972747" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000026613503312" />
+      <entry key="S5" value="1.0295806744512142" />
+      <entry key="S10" value="1.795169602260512" />
+      <entry key="S30" value="12.720774162947246" />
+      <entry key="S60" value="37.52134285583487" />
+      <entry key="M2" value="79.8992993839789" />
+      <entry key="M5" value="135.99281368711445" />
+      <entry key="M10" value="164.52290233207583" />
+      <entry key="M15" value="176.7587358297829" />
+      <entry key="M30" value="210.79227692043426" />
+      <entry key="H1" value="311.8603842422702" />
+      <entry key="H2" value="541.790684546996" />
+      <entry key="H4" value="915.6862761182562" />
+      <entry key="D1" value="1733.655811855052" />
+      <entry key="W1" value="1972.9139682838306" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="6.650109900050574E-290" />
-      <entry key="S2" value="6.606693231920016E-73" />
-      <entry key="S5" value="1.9573439465863957E-29" />
-      <entry key="S10" value="6.213835176921146E-15" />
-      <entry key="S30" value="2.9992739265686495E-5" />
-      <entry key="S60" value="0.008557361425266063" />
-      <entry key="M2" value="0.15399164427493" />
-      <entry key="M5" value="0.9648683742867418" />
-      <entry key="M10" value="3.196895918261914" />
-      <entry key="M15" value="7.202914012984167" />
-      <entry key="M30" value="21.52935514523467" />
-      <entry key="H1" value="47.680431583408506" />
-      <entry key="H2" value="97.95701902512978" />
-      <entry key="H4" value="169.37166734976904" />
-      <entry key="D1" value="300.9912443500087" />
-      <entry key="W1" value="335.73246901891565" />
+      <entry key="MS500" value="6.334899566103752E-102" />
+      <entry key="S2" value="8.655075627646432E-26" />
+      <entry key="S5" value="1.7374837194886678E-10" />
+      <entry key="S10" value="2.261369125341203E-5" />
+      <entry key="S30" value="0.05869049951772907" />
+      <entry key="S60" value="0.4194890478266341" />
+      <entry key="M2" value="1.1217337428026437" />
+      <entry key="M5" value="2.0240556497898026" />
+      <entry key="M10" value="2.472122600294487" />
+      <entry key="M15" value="2.763481709721795" />
+      <entry key="M30" value="5.727187686000233" />
+      <entry key="H1" value="20.455761494743754" />
+      <entry key="H2" value="62.385289770996" />
+      <entry key="H4" value="134.90465143645207" />
+      <entry key="D1" value="291.71168754114353" />
+      <entry key="W1" value="336.74075859214577" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5212339507761589" />
-      <entry key="MS500" value="0.9679137295598194" />
-      <entry key="S2" value="1.9825359463899177" />
-      <entry key="S5" value="2.854517428854198" />
-      <entry key="S10" value="3.341376903715617" />
-      <entry key="S30" value="3.7572387910819547" />
-      <entry key="S60" value="3.9006148856729554" />
-      <entry key="M2" value="4.675791541584392" />
-      <entry key="M5" value="12.792064614174784" />
-      <entry key="M10" value="41.63585020294738" />
-      <entry key="M15" value="80.89002614178446" />
-      <entry key="M30" value="195.2910724387107" />
-      <entry key="H1" value="369.1576902047705" />
-      <entry key="H2" value="666.6492301965885" />
-      <entry key="H4" value="1090.2568923191022" />
-      <entry key="D1" value="1900.1319456873111" />
-      <entry key="W1" value="2119.261883544314" />
+      <entry key="MS100" value="0.013984766733249564" />
+      <entry key="MS500" value="0.4257268538744725" />
+      <entry key="S2" value="0.8077633023572816" />
+      <entry key="S5" value="0.9472673031323869" />
+      <entry key="S10" value="1.7476226752984036" />
+      <entry key="S30" value="12.742692118610092" />
+      <entry key="S60" value="37.90313422811541" />
+      <entry key="M2" value="80.98730049739338" />
+      <entry key="M5" value="137.99600914261396" />
+      <entry key="M10" value="166.98275033189913" />
+      <entry key="M15" value="179.51310448002212" />
+      <entry key="M30" value="216.50915908328224" />
+      <entry key="H1" value="332.29703088639025" />
+      <entry key="H2" value="604.1487755376239" />
+      <entry key="H4" value="1050.5632100545126" />
+      <entry key="D1" value="2025.3579744245383" />
+      <entry key="W1" value="2309.653167321731" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -142,6 +132,7 @@
           </model>
         </option>
         <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
       </template>
     </option>
   </component>
@@ -159,14 +150,14 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "back-proposal",
+    "git-widget-placeholder": "execution",
     "javascript.preferred.runtime.type.id": "node",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "junie.project.settings",
+    "settings.editor.selected.configurable": "com.intellij.ml.llm.agents.skills.settings",
     "to.speed.mode.migration.done": "true",
     "ts.external.directory.path": "/home/jabir/WebstormProjects/charity-system/frontend/node_modules/typescript/lib",
     "vue.rearranger.settings.migration": "true"
@@ -184,7 +175,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.25134.101" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.8665.341" />
       </set>
     </attachedChunks>
   </component>
@@ -201,7 +192,14 @@
       <workItem from="1782206151807" duration="7366000" />
       <workItem from="1782218343356" duration="278000" />
       <workItem from="1782221966799" duration="2795000" />
-      <workItem from="1782625737459" duration="6311000" />
+      <workItem from="1782625737459" duration="7666000" />
+      <workItem from="1782750652343" duration="1251000" />
+      <workItem from="1782754962135" duration="5818000" />
+      <workItem from="1782842869198" duration="1064000" />
+      <workItem from="1783096118800" duration="3351000" />
+      <workItem from="1783102828335" duration="1293000" />
+      <workItem from="1798540813281" duration="1922000" />
+      <workItem from="1798554022699" duration="1634000" />
     </task>
     <servers />
   </component>

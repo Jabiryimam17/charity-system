@@ -54,7 +54,7 @@ class ScoreEvents(models.Model):
 
     class Meta:
         indexes = [
-            models.Index(fields=['user_address', 'role', 'score_id']),
+            models.Index(fields=['user_address', 'role', 'criterion']),
             models.Index(fields=['block_number'])
         ]
 
